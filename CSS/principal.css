@@ -1,0 +1,28 @@
+.titulo {
+  color: #e6067d;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  font-family: "Agbalumo", system-ui;
+}
+
+input.btn.btn-rosa {
+  background-color: #e958a1;
+  border: none;
+}
+
+input.btn.btn-rosa:hover {
+  background-color: #e6067d;
+}
+
+a.btn.btn-rosa {
+  background-color: #e958a1;
+  border: none;
+}
+
+a.btn.btn-rosa:hover {
+  background-color: #e6067d;
+}
+
+label.form-label {
+  color: #e6067d;
+}
